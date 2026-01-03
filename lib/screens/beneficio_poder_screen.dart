@@ -25,8 +25,24 @@ class BeneficioPoderScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Beneficio Poder'),
+        automaticallyImplyLeading: false,
+        centerTitle: true,
+        title: const Text(
+          'Beneficio - Poder',
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
+            letterSpacing: 1.1,
+          ),
+        ),
+        leading: Padding(
+          padding: const EdgeInsets.all(8),
+          child: Image.asset(
+            'assets/icon/app_icon.png',
+            fit: BoxFit.contain,
+          ),
+        ),
       ),
+
       body: Padding(
           padding: const EdgeInsets.all(16),
           child: Column(
